@@ -23,7 +23,7 @@ const mkId = () => Math.random().toString(36).slice(2, 8);
 const today = () => new Date().toISOString().split("T")[0];
 const fmt = s => { try { return new Date(s + "T12:00:00").toLocaleDateString("en", { month: "short", day: "numeric" }); } catch { return s; } };
 
-/* ── Feature Catalog ── */
+/*Feature Catalog*/
 const FEATURES = [
   { id: "ai_journal",    label: "AI Journal",          desc: "AI prompts + personal reflections after every entry",   price: 1.99, icon: "✦" },
   { id: "deep_sessions", label: "Deep Sessions",        desc: "12 guided sessions from As Planned, But Alone",        price: 1.49, icon: "🧠" },
